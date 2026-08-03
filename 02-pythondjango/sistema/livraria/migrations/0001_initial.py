@@ -15,7 +15,7 @@ class Migration(migrations.Migration):
             name='Livro',
             fields=[
                 ('id', models.AutoField(primary_key=True, serialize=False)),
-                ('titulo', models.CharField(max_length=100, verbose_name='Título')),
+                ('titulo', models.CharField(max_length=100, verbose_name='Titulo')),
                 ('imagem', models.ImageField(null=True, upload_to='imagens/', verbose_name='Imagem')),
                 ('descricao', models.TextField(null=True, verbose_name='descrição')),
             ],

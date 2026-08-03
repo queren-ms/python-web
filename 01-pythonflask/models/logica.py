@@ -1,9 +1,8 @@
-#definindo a função e recebendo dois parametros()
-def calcular_combusivel(litros, preco):
-    total = litros * preco #criando um calculo na função com os parametros
+def calcular_combustivel(litros, preco):
+    total = litros * preco
     mensagem = ""
     if total > 200:
-        mensagem = "O gasto ultapassou R$ 200,00!"
+        mensagem = "O gasto ultrapassou R$ 200,00!"
     return total, mensagem
 
 def calcular_joias(valor, percentual):
@@ -18,8 +17,7 @@ def calcular_media(nota1, nota2):
         resultado = "Maior que 6"
     elif media < 6:
         resultado = "Menor que 6"
-    else:
+    else: 
         resultado = "Igual a 6"
-
+    
     return media, resultado
-

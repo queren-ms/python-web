@@ -3,8 +3,8 @@ from models.logica import *
 
 app = Flask(__name__)
 
-@app.route('/') #página/rota principal de um site
-def home(): 
+@app.route('/')
+def home():
     return render_template('index.html')
 
 @app.route('/combustivel', methods = ['GET', 'POST'])
@@ -15,11 +15,11 @@ def combustivel():
     if request.method == 'POST':
         litros = float(request.form['litros'])
         preco = float(request.form['preco'])
-        total, mensagem = calcular_combusivel(litros, preco)
+        total, mensagem = calcular_combustivel(litros, preco)
 
     return render_template('combustivel.html', total=total, mensagem=mensagem)
 
-@app.route('/joias', methods =['GET', 'POST'])
+@app.route('/joias', methods = ['GET', 'POST'])
 def joias():
     resultado = None
 
@@ -27,8 +27,9 @@ def joias():
         valor = float(request.form['valor'])
         percentual = float(request.form['percentual'])
         resultado = calcular_joias(valor, percentual)
-
+    
     return render_template('joias.html', resultado=resultado)
+
 
 @app.route('/educacao', methods = ['GET', 'POST'])
 def educacao():
@@ -45,3 +46,4 @@ def educacao():
 if __name__ == '__main__':
     app.run(debug=True)
 
+    

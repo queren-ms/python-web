@@ -17,14 +17,16 @@
     </head>
 
     <body>
-        <nav class="navbar navbar-expand navbar-light bg-light">
-            <div class="nav navbar-nav">
-                <a class="nav-item nav-link active" href="{% url 'inicio' %}">Início</a>
-                <a class="nav-item nav-link active" href="{% url 'livros' %}">Livros</a>
-                <a class="nav-item nav-link active" href="{% url 'sobre' %}">Sobre</a>
-            </div>
-        </nav>
-        
+       <nav class="navbar navbar-expand navbar-light bg-light">
+        <div class="nav navbar-nav">
+           
+            <a class="nav-item nav-link active" href="{% url 'inicio' %}">Início</a>
+            <a class="nav-item nav-link active" href="{% url 'livros' %}">Livros</a>
+            <a class="nav-item nav-link active" href="{% url 'sobre' %}">Sobre</a>
+        </div>
+       </nav>
+              
+
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -33,6 +35,7 @@
                 </div>
             </div>
         </div>
+
         
         <!-- Bootstrap JavaScript Bundle (includes Popper) -->
         <script
